@@ -1,4 +1,4 @@
-···ROUND 1···
+···SEED LOANWORDS (FROM THE 2000 SEED ANNOTATIONS)···
 
 Domin
 SSac
@@ -211,7 +211,7 @@ weekend
 wiski
 ycalmini
 
-···ROUND 2···
+···EXPANSION ROUND 1 (UNIQUE FORMS IN THIS ROUND)···
 
 Dobl
 PC
@@ -335,7 +335,7 @@ train
 villa
 ytcharja
 
-···ROUND 3···
+···EXPANSION ROUND 2 (UNIQUE FORMS IN THIS ROUND)···
 
 2otel
 5aymarka
@@ -425,7 +425,7 @@ trini
 tscana
 ytxrja
 
-···ROUND 4···
+···EXPANSION ROUND 3 (UNIQUE FORMS IN THIS ROUND)···
 
 5aytperima
 aflam
